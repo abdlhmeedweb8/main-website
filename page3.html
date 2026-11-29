@@ -7,11 +7,10 @@
     <link rel="icon" type="image/png" href="img.png">
 
     <style>
-        /* إعدادات الخلفية بنفس لون الورقة البيج بالصورة تماماً وثبات الأبعاد */
         body {
             margin: 0;
             padding: 0;
-            background-color: #9a856c; /* نفس درجة البيج الدافئ من صورتك */
+            background-color: #9a856c;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             min-height: 100vh;
             display: flex;
@@ -22,17 +21,15 @@
             box-sizing: border-box;
         }
 
-        /* الحاوية الرئيسية للعناصر في السنتر */
         .main-container {
             display: flex;
             flex-direction: column;
             align-items: center;
             width: 100%;
-            max-width: 450px; /* العرض المثالي للصورة والمربع */
-            gap: 20px; /* المسافة بين الصورة والمربع والزر */
+            max-width: 450px; 
+            gap: 20px; 
         }
 
-        /* كود حاوية الصورة في النص بالضبط */
         .image-box {
             width: 100%;
             display: flex;
@@ -44,31 +41,29 @@
             width: 100%;
             height: auto;
             border-radius: 12px;
-            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15); /* ظل ناعم تحت الصورة */
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
         }
 
-        /* المربع الصغير اللي تحت الصورة وفيه الجملة الحلوة */
         .small-comment-box {
-            background-color: #cc9c6f; /* مربع أبيض ناعم ليبرز الجملة */
+            background-color: #cc9c6f;
             padding: 15px 25px;
             border-radius: 10px;
             box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
             text-align: center;
-            width: 85%; /* أصغر نتفة من عرض الصورة للتناسق */
+            width: 85%; 
             box-sizing: border-box;
         }
 
         .sweet-sentence {
             margin: 0;
-            color: black; /* لون خط بني دافئ متناسق مع البيج */
+            color: black; 
             font-size: 1.1rem;
             font-weight: 600;
             line-height: 1.5;
         }
 
-        /* زر الانتقال للصفحة الرابعة */
         .next-btn {
-            background-color: #cc9c6f; /* لون متناسق مع الخط والخلفية */
+            background-color: #cc9c6f;
             color: black;
             text-decoration: none;
             padding: 10px 35px;
@@ -86,7 +81,6 @@
             box-shadow: 0 6px 15px rgba(0,0,0,0.15);
         }
 
-        /* ريسبونسف للجوالات للتأكد من أن الأبعاد ممتازة دائماً */
         @media (max-width: 480px) {
             .main-container {
                 width: 95%;
