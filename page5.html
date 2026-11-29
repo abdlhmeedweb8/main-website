@@ -7,7 +7,6 @@
     <link rel="icon" type="image/png" href="img.png">
 
     <style>
-        /* إعدادات الخلفية بالتلون الأبيض المريح والأزرق الناعم */
         body {
             margin: 0;
             padding: 40px 20px;
@@ -18,11 +17,10 @@
             display: flex;
             flex-direction: column;
             align-items: center;
-            justify-content: space-between; /* يضمن دفع الزر الأخير لنهاية الصفحة */
+            justify-content: space-between;
             box-sizing: border-box;
         }
 
-        /* حاوية تجمع العنوان والشبكة معاً في الأعلى */
         .top-content {
             display: flex;
             flex-direction: column;
@@ -33,7 +31,6 @@
             margin-bottom: 40px;
         }
 
-        /* عنوان الصفحة */
         .page-title {
             font-size: 1.8rem;
             color: #1e3a8a;
@@ -43,7 +40,6 @@
             text-shadow: 0 2px 4px rgba(0,0,0,0.05);
         }
 
-        /* شبكة المربعات الصغيرة */
         .links-grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
@@ -52,7 +48,6 @@
             max-width: 500px;
         }
 
-        /* تصميم المربع الصغير والرابط بداخلها */
         .link-card {
             background-color: #ffffff;
             border: 1px solid #d0e1fd;
@@ -64,7 +59,6 @@
             align-items: center;
         }
 
-        /* إعدادات الرابط (بدون خطوط تحتها) */
         .link-card a {
             display: block;
             width: 100%;
@@ -77,7 +71,6 @@
             transition: color 0.3s ease;
         }
 
-        /* تأثير الحركة والتفاعل عند تمرير الماوس */
         .link-card:hover {
             transform: translateY(-4px);
             background-color: #2563eb;
@@ -89,29 +82,26 @@
             color: #ffffff;
         }
 
-        /* تصميم زر الانتقال للصفحة الأخيرة المثبت في النهاية */
         .next-btn {
-            background-color: #1e3a8a; /* أزرق فخم غامق */
+            background-color: #1e3a8a;
             color: #ffffff;
-            text-decoration: none; /* بدون خط تحت الكلام */
+            text-decoration: none;
             padding: 12px 40px;
             font-size: 1rem;
             font-weight: bold;
             border-radius: 25px;
             box-shadow: 0 4px 15px rgba(30, 58, 138, 0.2);
             transition: all 0.3s ease;
-            margin-top: auto; /* يضمن ثباته أسفل الحاوية تماماً */
+            margin-top: auto;
         }
 
         .next-btn:hover {
             transform: translateY(-2px);
-            background-color: #2563eb; /* يفتح اللون عند التمرير */
+            background-color: #2563eb;
             box-shadow: 0 6px 20px rgba(37, 99, 235, 0.3);
         }
 
-        /* ==========================================================================
-           كود الريسبونسف (Media Query) المخصص لشاشات الجوال
-           ========================================================================== */
+        
         @media (max-width: 480px) {
             body {
                 padding: 30px 15px;
