@@ -6,7 +6,6 @@
     <title>Our Special Night</title>
     <link rel="icon" type="image/png" href="img.png">
     <style>
-        /* إعدادات الخلفية الفلكية وثبات الصفحة الأساسي للابتوب */
         body {
             margin: 0;
             padding: 0;
@@ -15,7 +14,7 @@
             font-family: 'Courier New', Courier, monospace;
             height: 100vh;
             width: 100vw;
-            overflow: hidden; /* يمنع السكرول باللابتوب */
+            overflow: hidden; 
             box-sizing: border-box;
             display: flex;
             flex-direction: column;
@@ -24,7 +23,6 @@
             position: relative;
         }
 
-        /* تأثير النجوم المتحركة والوميض في الخلفية */
         body::before, body::after {
             content: "";
             position: absolute;
@@ -61,7 +59,6 @@
             z-index: 1;
         }
 
-        /* --- القسم العلوي: الساوند ويف والمورس --- */
         .top-center-section {
             display: flex;
             flex-direction: column;
@@ -111,7 +108,6 @@
             margin-top: 15px;
         }
 
-        /* --- القسم الأوسط --- */
         .middle-main-layout {
             display: flex;
             justify-content: space-between;
@@ -231,7 +227,6 @@
             margin-bottom: 5px;
         }
 
-        /* --- القسم السفلي: يحتوي على تفاصيل الفوتر الفلكي فقط --- */
         .bottom-section {
             display: flex;
             flex-direction: column;
@@ -255,13 +250,12 @@
             opacity: 0.7;
         }
 
-        /* حاوية لتثبيت بوكس الكلام في الزاوية السفلى اليسار على شاشات اللابتوب */
         .left-message-container {
             position: absolute;
             bottom: 20px;
             left: 40px;
             max-width: 320px;
-            background-color: rgba(244, 234, 225, 0.08); /* خلفية داكنة خفيفة متناسقة مع لون القمر */
+            background-color: rgba(244, 234, 225, 0.08);
             border: 1px solid rgba(244, 234, 225, 0.2);
             padding: 15px;
             border-radius: 12px;
@@ -276,17 +270,15 @@
             color: #f4eae1;
             text-align: justify;
             direction: rtl;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* خط ناعم ومريح لقراءة النص الطويل */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
         }
 
-        /* حاوية لتثبيت زر القمر في الزاوية السفلى اليمين على شاشات اللابتوب */
         .moon-btn-container {
             position: absolute;
             bottom: 20px;
             right: 40px;
         }
 
-        /* تصميم زر القمر الدائري */
         .moon-button {
             background-color: #f4eae1;
             color: #030611;
@@ -313,9 +305,6 @@
             background-color: #ffffff;
         }
 
-        /* ==========================================================================
-           كود الريسبونسف (Media Query) المخصص لشاشات الجوال
-           ========================================================================== */
         @media (max-width: 768px) {
             body {
                 height: auto;
@@ -353,7 +342,6 @@
                 margin-bottom: 10px;
             }
 
-            /* في الجوال: ينزل بوكس الكلام بالمنتصف ليعطي مساحة قراءة ممتازة */
             .left-message-container {
                 position: relative;
                 bottom: 0;
@@ -362,7 +350,6 @@
                 margin: 10px auto;
             }
 
-            /* في الجوال: يظهر زر القمر بالمنتصف في نهاية الشاشة تماماً */
             .moon-btn-container {
                 position: relative;
                 bottom: 0;
